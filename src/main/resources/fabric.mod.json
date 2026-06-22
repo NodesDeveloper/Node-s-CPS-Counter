@@ -1,0 +1,31 @@
+{
+    "schemaVersion": 1,
+    "id": "nodos-cps-counter",
+    "version": "${version}",
+    "name": "CPS Counter",
+    "description": "A minimalist CPS counter mod.",
+    "authors": [
+        "Developer"
+    ],
+    "contact": {},
+    "license": "MIT",
+    "icon": "assets/nodos-cps-counter/icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "client": [
+            "nodo.cpscounter.CpsCounterMod"
+        ],
+        "modmenu": [
+            "nodo.cpscounter.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "nodos-cps-counter.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=0.19.3",
+        "minecraft": "~1.21.11",
+        "java": ">=21",
+        "fabric-api": "*"
+    }
+}
